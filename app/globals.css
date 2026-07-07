@@ -18,6 +18,9 @@
     --foreground: #ededed;
   }
 }
+* {
+  touch-action: manipulation;
+}
 
 body {
   background: var(--background);
